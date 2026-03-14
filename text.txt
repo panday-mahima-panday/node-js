@@ -1,0 +1,14 @@
+hello world this is my first node js file and i want to explore it more and more
+i can not give up 
+161616161616
+
+
+steps for any new app
+0.npm init
+1.npm install -y
+2.npm install express --save
+3.npm install body-parser
+4.npm install --save -dev nodemon
+5.npm install tailwindcss@3 postcss prefixer 
+6.npx tailwindcss init -p
+7.npm install
